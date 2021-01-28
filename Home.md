@@ -17,7 +17,9 @@ Description of each R script.
 
      "gene_id"   "variant_id"   "tss_distance"   "ma_samples"   "ma_count"   "maf"   "pval_nominal"   "slope"   "slope_se"
 
-   - 
+   - A file of index SNPs. It has the following 9 columns.
+
+     "rsid"   "CHR"   "Base-pair position in build 38"   "Base-pair position in build 37"   "SNP id in GTEx"   "SNP id in TCGA genotype data"   "SNP id in TCGA GWAS"   "loci index"   "Phenotype"
 
 
 
